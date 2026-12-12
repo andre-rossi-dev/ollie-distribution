@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://andre-rossi-dev.github.io/ollie-distribution/packages/0.2.0/setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVUvMU5lN2FTRy9nRkVZcFBkaEJPQ04rd1lINUhkSU9kOFIveC8vQTl0VG5TNUZXanUvOHNCbDcvZlF2NkZzRng3ZGpPZGExSmFycktVWndxK3NGVnhYSnNDOHQxYlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI3NzE0CWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC4yLjAKQTVkOUpaekw0SVlmSWNwL0JKU2tNZ2hvS1hWOEhzaXR3SkhuanlzZDdIR1ZwN2cyQ0JvMjhKMVp5cFc3OWEyTmhCYkxqblRyWGw3Y0FHaXFtU21NQUE9PQo="
+    }
+  },
+  "ollie": {
+    "body": "{\n  \"kind\": \"ollie.windows-nsis.v1\",\n  \"product\": \"vemu\",\n  \"profile\": \"app.vemu.desktop\",\n  \"platform\": \"windows-x86_64\",\n  \"version\": \"0.2.0\",\n  \"size\": 3321796,\n  \"setup_sha256\": \"686e38c0a7f64817bd450b767fcce396fc6d1e34aad7c643f22d71ac968d7e88\",\n  \"pe_sha256\": \"efc56e5f79010cc46634db2e12f8d3e340f889ab8c9e9bbe1ddbd2d6919ccc2b\"\n}\n",
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVUvMU5lN2FTR3hSY01yNVNpQmdjdzRMbHRSM0g4TUlsVlZFajUwQng0dU9mN201eVJMOFpZOFg1dE5xbytXbjhOc0lwV05VOUd5NHRvdTN6SU5zTkt1aDc2WFJoblFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI3NzI4CWZpbGU6ZGVzY3JpcHRvci5qc29uCXZlcnNpb246MC4yLjAKbTdSUGkvZ2tzTk9odlJGVVZNeUhXVjRVY21heTkzdG5YY3dFQ202MG53clRIVG9RdTBJcUdXY2pwWjVWQUR3eUx6MUc0MEJ2WStTdlZlS0x1UWxmQ3c9PQo="
+  }
+}
