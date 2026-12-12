@@ -1,0 +1,11 @@
+{
+  "kind": "ollie.windows-nsis.v1",
+  "product": "vemu",
+  "profile": "app.vemu.desktop",
+  "platform": "windows-x86_64",
+  "version": "0.2.1",
+  "notes": "O rodapé de Hoje agora mostra a mesma versão instalada que aparece em Configurações. Enquanto a versão estiver indisponível, o rodapé mostra apenas Ollie.",
+  "size": 3322182,
+  "setup_sha256": "aa7fb8a21091bedd1627a68ee405e11084cfa66a88c0e65a16859e598c88360a",
+  "pe_sha256": "4e8336e16c8d15dee7b49994cb7a39d28cd26cfa22a4c98ca7f197d14cd74aee"
+}
