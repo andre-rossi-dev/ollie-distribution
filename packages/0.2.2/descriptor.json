@@ -1,0 +1,11 @@
+{
+  "kind": "ollie.windows-nsis.v1",
+  "product": "vemu",
+  "profile": "app.vemu.desktop",
+  "platform": "windows-x86_64",
+  "version": "0.2.2",
+  "notes": "A tela Hoje ganhou uma paisagem que muda com o horário, uma lista mais simples e um círculo de progresso. Veja a tarefa em andamento, escolha a próxima e adicione tarefas sem perder a ordem que você definiu.\n\nOs novos avisos mostram quando uma operação está em andamento, foi concluída ou precisa de atenção. Antes de restaurar um backup, você pode conferir o que vai mudar. Depois da restauração, o Ollie mostra onde guardou a cópia anterior.\n\nEm Configurações, ficou mais fácil encontrar os controles de áudio, backup e atualização. Os erros importantes permanecem visíveis para você ler e decidir o que fazer.",
+  "size": 3327974,
+  "setup_sha256": "420ee3bd290f9651f0d2b8bc59b9daf5feeca9632cfd9ccf4aa98c2dca437893",
+  "pe_sha256": "c3c29b7765fa49df2bf03c7b2f522daa7e9924ba368973dc38afbef0ccb6bb83"
+}
