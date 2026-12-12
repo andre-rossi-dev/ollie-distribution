@@ -1,0 +1,10 @@
+{
+  "kind": "ollie.windows-nsis.v1",
+  "product": "vemu",
+  "profile": "app.vemu.desktop",
+  "platform": "windows-x86_64",
+  "version": "0.2.0",
+  "size": 3321796,
+  "setup_sha256": "686e38c0a7f64817bd450b767fcce396fc6d1e34aad7c643f22d71ac968d7e88",
+  "pe_sha256": "efc56e5f79010cc46634db2e12f8d3e340f889ab8c9e9bbe1ddbd2d6919ccc2b"
+}
