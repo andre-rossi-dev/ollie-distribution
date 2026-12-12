@@ -1,13 +1,13 @@
 {
-  "version": "0.2.1",
+  "version": "0.2.2",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://andre-rossi-dev.github.io/ollie-distribution/packages/0.2.1/setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVUvMU5lN2FTRzh1cW5Sdkd4RVhacnByMEpMdTY5SURxUjl5UGd4RjJFaGlkVmQ5VGh1bFpJM1RFOUJzVXhzekVWTE1peHJDbGY1YVptbUFPZTFQTlEwcDRjZ2t3dGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQ0NzY2CWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC4yLjEKMnp6L1pHNEVFYldPeHFrbHVielo0T1JVTHRwN05SOEZ5YnRGVE1rdUtNNjB4UUxCZG4yUWIwNkE5RmVVS2E0VUp5VG5icWhMNW53S213OUhsclZZQ1E9PQo="
+      "url": "https://andre-rossi-dev.github.io/ollie-distribution/packages/0.2.2/setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVUvMU5lN2FTR3kySGF6WWk2bmdycG9UdUVuaVBpS3BTc0RKMTh1RGNqUC8wVS9paE1QSHFCblFmZmMvdU9GdDY0Mk1URVJ1TEFkcUUyNEFMVWxFZHBhMDNFQUhpeHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAyOTA5CWZpbGU6c2V0dXAuZXhlCXZlcnNpb246MC4yLjIKdElwdUtuWUQrVTJxUkFaM3h3ZDBqSFZFbXU5ditJZkhNT0RvVU5vbzROMlNiOC9wT04zN0ZCaW1maXlTdHRKQ0hKUXhVaGV5aTdiSTNzeWxscEE1Qnc9PQo="
     }
   },
   "ollie": {
-    "body": "{\n  \"kind\": \"ollie.windows-nsis.v1\",\n  \"product\": \"vemu\",\n  \"profile\": \"app.vemu.desktop\",\n  \"platform\": \"windows-x86_64\",\n  \"version\": \"0.2.1\",\n  \"notes\": \"O rodapé de Hoje agora mostra a mesma versão instalada que aparece em Configurações. Enquanto a versão estiver indisponível, o rodapé mostra apenas Ollie.\",\n  \"size\": 3322182,\n  \"setup_sha256\": \"aa7fb8a21091bedd1627a68ee405e11084cfa66a88c0e65a16859e598c88360a\",\n  \"pe_sha256\": \"4e8336e16c8d15dee7b49994cb7a39d28cd26cfa22a4c98ca7f197d14cd74aee\"\n}\n",
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVUvMU5lN2FTRzYzVHAwWFpvWElkdnRLSVB4WnlUNnBYUktCeFp6bWErNGdwTzFyM3E0UUJiVjZZVVB4UjVFUmNkSXRBRE5xNGFyMDk3aTJtTGtnck1DdWd2TVNpRWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDQ0Nzc2CWZpbGU6ZGVzY3JpcHRvci5qc29uCXZlcnNpb246MC4yLjEKcHdWSkxJK3RWcWl3VTM1RVhFK2tMNy9YZHJnRGhyT2NKUVdEaGpYN2xFOStEKzVpTVVLd2RWV0JNalRWT0w4YWtybjk4aDhTRktZQjY0Sk5EekRHQ3c9PQo="
+    "body": "{\n  \"kind\": \"ollie.windows-nsis.v1\",\n  \"product\": \"vemu\",\n  \"profile\": \"app.vemu.desktop\",\n  \"platform\": \"windows-x86_64\",\n  \"version\": \"0.2.2\",\n  \"notes\": \"A tela Hoje ganhou uma paisagem que muda com o horário, uma lista mais simples e um círculo de progresso. Veja a tarefa em andamento, escolha a próxima e adicione tarefas sem perder a ordem que você definiu.\\n\\nOs novos avisos mostram quando uma operação está em andamento, foi concluída ou precisa de atenção. Antes de restaurar um backup, você pode conferir o que vai mudar. Depois da restauração, o Ollie mostra onde guardou a cópia anterior.\\n\\nEm Configurações, ficou mais fácil encontrar os controles de áudio, backup e atualização. Os erros importantes permanecem visíveis para você ler e decidir o que fazer.\",\n  \"size\": 3327974,\n  \"setup_sha256\": \"420ee3bd290f9651f0d2b8bc59b9daf5feeca9632cfd9ccf4aa98c2dca437893\",\n  \"pe_sha256\": \"c3c29b7765fa49df2bf03c7b2f522daa7e9924ba368973dc38afbef0ccb6bb83\"\n}\n",
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbVUvMU5lN2FTR3c4Z05LbE0zQ1FhNi9vTWpqV1NBbmRWOTB0d0czQjlyU3RzcEhPVXVuT3l1YlhvRGx2TDNoTTdLcE93QkN4TGdPYnU1cWxGOEVIRVI3M2NNVTdnUHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAyOTI4CWZpbGU6ZGVzY3JpcHRvci5qc29uCXZlcnNpb246MC4yLjIKb2pub2VpZys5Y2txK3hlVllZTmNob2JmdTQ0T1pjV2d6c0VzeTViYThyWXh4cXJDUTVjS3oxaEpRMlNJMDNod2FtblQyY1JyekREYTdMZ2VvcjM1QWc9PQo="
   }
 }
